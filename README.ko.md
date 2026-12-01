@@ -2,7 +2,7 @@
 
 **CONNECT AI LAB 이 만든 오픈소스 · 모두를 위한 AI 교육.** 커머스 콘텐츠, 지식 콘텐츠를 만들 때 쓰는 콘텐츠 AI 자동화 에이전트예요. 내 영상을 주면 그 위에 모션그래픽을 올려요.
 
-[![만든 사람의 실제 영상 위 모션그래픽](docs/hero_v2.webp)](docs/index.html)
+[![만든 사람의 실제 영상 위 모션그래픽](docs/hero_v2.webp)](https://wonseokjung.github.io/connect-ai-video-motion/)
 
 ## 시작
 
@@ -45,7 +45,7 @@ npx connect-ai-video-motion install-skill
 
 ## 이런 것도 만들 수 있어요
 
-카탈로그에 그래픽 <!--n-->80<!--/n-->개, 하나에 `plan.json` 한 줄. 묶음을 열어 보세요. [카탈로그 페이지](docs/index.html)에는 전부 살아 있는 클립과 복사할 프롬프트가 있습니다.
+카탈로그에 그래픽 <!--n-->80<!--/n-->개, 하나에 `plan.json` 한 줄. 묶음을 열어 보세요. [카탈로그 페이지](https://wonseokjung.github.io/connect-ai-video-motion/)에는 전부 살아 있는 클립과 복사할 프롬프트가 있습니다.
 
 <details open><summary><b>몸을 아는 그래픽 · 11</b>: 손을 따라가고, 손가락을 세고, 사람 뒤에 서고, 윤곽을 따라갑니다.</summary>
 
@@ -110,7 +110,7 @@ npx connect-ai-video-motion install-skill
 
 <!-- gallery:end -->
 
-**[카탈로그 페이지 열기](docs/index.html)**: 그래픽 <!--n-->80<!--/n-->종을 실제 영상 위 살아 있는 클립으로, 종류별로 골라 보고, 코딩 에이전트에게 줄 프롬프트를 복사합니다.
+**[카탈로그 페이지 열기](https://wonseokjung.github.io/connect-ai-video-motion/)**: 그래픽 <!--n-->80<!--/n-->종을 실제 영상 위 살아 있는 클립으로, 종류별로 골라 보고, 코딩 에이전트에게 줄 프롬프트를 복사합니다.
 
 ## 어떻게 동작하나
 
@@ -140,7 +140,7 @@ MMA 가 여러 무술의 좋은 기술을 하나로 이어 붙였듯이, 이 키
 
 > **라이선스.** 이 키트는 MIT 입니다. 바탕인 [Remotion](https://www.remotion.dev) 은 MIT 가 아닙니다. 개인, 직원 3명 이하 회사, 비영리는 무료이고 그 밖의 회사는 Remotion Company License 가 필요합니다([LICENSE.md](https://github.com/remotion-dev/remotion/blob/main/LICENSE.md)). 카탈로그 일부는 같은 Remotion License 패키지를 쓰고, HyperFrames 블록은 Apache-2.0, GSAP 는 GreenSock 의 standard no-charge license 입니다. 항목마다 `meta.json` 에 라이선스가 적혀 있고 전체 목록은 [NOTICE.md](NOTICE.md) 에 있습니다.
 
-위 영상과 [카탈로그 페이지](docs/index.html)의 모든 클립은 만든 사람의 실제 영상입니다(방 네 곳, 빛 네 가지, 허락하에 실었습니다). 그래픽 하나가 `plan.json` 한 줄이고, 화면 글자는 그 클립에서 그가 한 말입니다(한국어, 화면은 영어). 손 위치를 손으로 적은 상자는 없습니다. 몸 인식이 찾았습니다.
+위 영상과 [카탈로그 페이지](https://wonseokjung.github.io/connect-ai-video-motion/)의 모든 클립은 만든 사람의 실제 영상입니다(방 네 곳, 빛 네 가지, 허락하에 실었습니다). 그래픽 하나가 `plan.json` 한 줄이고, 화면 글자는 그 클립에서 그가 한 말입니다(한국어, 화면은 영어). 손 위치를 손으로 적은 상자는 없습니다. 몸 인식이 찾았습니다.
 
 <p align="center"><img src="docs/gallery/_before_after.webp" width="720" alt="전과 후: 같은 프레임, 그래픽 없이와 한 줄로"><br><sub>전과 후. 같은 프레임을 그래픽 없이, 그리고 plan.json 한 줄로. 글자가 사람 뒤에 섭니다(사람 매트가 앞).</sub></p>
 
@@ -150,7 +150,7 @@ MMA 가 여러 무술의 좋은 기술을 하나로 이어 붙였듯이, 이 키
 
 | | 파일 | 볼 것 |
 |---|---|---|
-| 카탈로그 페이지 | [docs/index.html](docs/index.html) | 그래픽 <!--n-->80<!--/n-->종, 하나에 살아 있는 클립 하나, `kind` · 라이선스 · 복사할 프롬프트 |
+| 카탈로그 페이지 | [wonseokjung.github.io/connect-ai-video-motion](https://wonseokjung.github.io/connect-ai-video-motion/) | 그래픽 <!--n-->80<!--/n-->종, 하나에 살아 있는 클립 하나, `kind` · 라이선스 · 복사할 프롬프트 |
 | 릴 | [docs/hero_v2.mp4](docs/hero_v2.mp4) | 맨 위 영상의 1920x1080 버전(소리 있는 버전: [docs/hero_v2_social.mp4](docs/hero_v2_social.mp4)) |
 | 시트 | [docs/sheet.jpg](docs/sheet.jpg) | 그래픽마다 정점의 정지 화면 하나 |
 | 몸 | [docs/body_sheet.jpg](docs/body_sheet.jpg) | 몸 인식이 보는 것: 사람 영역, 관절, 손, 손가락 수 |
